@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360" fill="none">
+  <rect width="480" height="360" rx="20" fill="#EAF5EE"/>
+  <path d="M90 280C135 135 255 75 395 85C355 215 245 280 90 280Z" fill="#2E8B57" stroke="#123C2A" stroke-width="4"/>
+  <path d="M105 268C200 202 290 142 380 92" stroke="#8CE0AE" stroke-width="4" stroke-linecap="round"/>
+  <path d="M180 218L215 170M235 182L272 135M280 156L318 118" stroke="#62C78B" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="20" y="336" fill="#123C2A" font-family="sans-serif" font-size="14" font-weight="700">Sample: Healthy Green Paddy Leaf</text>
+</svg>

@@ -1,0 +1,27 @@
+{
+  "name": "KisanMitra AI — Smart Farming Companion for Bihar",
+  "short_name": "KisanMitra AI",
+  "description": "Offline-first AI farming assistant for Bihar farmers: Crop Doctor, Smart Irrigation, Mandi Prices, Seed & Fertilizer Advisor.",
+  "start_url": "/dashboard",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#F8F7F0",
+  "theme_color": "#123C2A",
+  "orientation": "portrait-primary",
+  "lang": "en-IN",
+  "categories": ["agriculture", "productivity", "utilities"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

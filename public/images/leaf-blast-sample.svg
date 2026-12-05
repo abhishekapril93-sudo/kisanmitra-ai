@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360" fill="none">
+  <rect width="480" height="360" rx="20" fill="#E8EFEA"/>
+  <path d="M85 280C125 140 245 70 395 75C360 205 260 285 85 280Z" fill="#4E8E49" stroke="#2D5A2A" stroke-width="4"/>
+  <path d="M100 268C195 205 290 140 382 82" stroke="#9AC67E" stroke-width="4" stroke-linecap="round"/>
+  <!-- Spindle-shaped Rice Blast lesions with grey center & brown margin -->
+  <ellipse cx="215" cy="175" rx="28" ry="11" transform="rotate(-24 215 175)" fill="#7A4B2A" stroke="#4D2B14" stroke-width="3"/>
+  <ellipse cx="215" cy="175" rx="16" ry="5" transform="rotate(-24 215 175)" fill="#C9C5B8"/>
+  <ellipse cx="290" cy="142" rx="24" ry="9" transform="rotate(-18 290 142)" fill="#7A4B2A" stroke="#4D2B14" stroke-width="3"/>
+  <ellipse cx="290" cy="142" rx="13" ry="4" transform="rotate(-18 290 142)" fill="#C9C5B8"/>
+  <ellipse cx="165" cy="222" rx="20" ry="8" transform="rotate(-30 165 222)" fill="#8B5A2B"/>
+  <ellipse cx="165" cy="222" rx="10" ry="3.5" transform="rotate(-30 165 222)" fill="#D2CFC3"/>
+  <text x="20" y="336" fill="#123C2A" font-family="sans-serif" font-size="14" font-weight="700">Sample: Paddy Leaf with Spindle Blast Lesions</text>
+</svg>
